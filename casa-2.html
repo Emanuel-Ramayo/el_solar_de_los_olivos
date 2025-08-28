@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Entre olivos centenarios y silencio andino: El Solar de los Olivos, en Tinogasta, ofrece paz, hospitalidad y naturaleza a 12 ha de paisaje tradicional catamarqueño.">
+  <title>El Solar de Los Olivos</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="/images/casona/solar-logo-2.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script type="text/javascript">
+    emailjs.init('Ca98_CedvO1oXBJF8')
+  </script>
+  <script src="https://www.google.com/recaptcha/enterprise.js" async defer></script>
+</head>
+
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="index.html#finca">La Finca</a></li>
+      <li><a href="index.html#ubicacion">Ubicación</a></li>
+      <li><a href="index.html#casas">Casas</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  <main id="main-cabana">
+    <section id="galeria-cabana1" class="galeria-responsive">
+      <div class="miniaturas">
+        <img src="images/cabana2/living.jpg" alt="living" onclick="cambiarImagen(this)">
+        <img src="images/cabana2/living-2.jpeg" alt="living" onclick="cambiarImagen(this)">
+        <img src="images/cabana2/calefactor.jpeg" alt="calefactor" onclick="cambiarImagen(this)">
+        <img src="images/cabana2/cocina.jpg" alt="cocina" onclick="cambiarImagen(this)">
+        <img src="images/cabana2/comedor.jpeg" alt="comedor" onclick="cambiarImagen(this)">
+        <img src="images/cabana2/habitacion-1.jpg" alt="habitacion" onclick="cambiarImagen(this)">
+        <img src="images/cabana2/habitacion-2.jpg" alt="habitacion" onclick="cambiarImagen(this)">
+        <img src="images/cabana2/galeria.jpg" alt="galeria" onclick="cambiarImagen(this)">
+        <img src="images/cabana2/baño.jpg" alt="baño" onclick="cambiarImagen(this)">
+
+      </div>
+
+      <div class="imagen-principal">
+        <img id="imagen-grande" src="images/cabana2/living.jpg" alt="Imagen principal">
+      </div>
+    </section>
+    <section id="info-cabana2">
+      <h2>Casa para 5 personas</h2>
+      <p><strong>Ambientes:</strong></p>
+      <div class="servicios">
+        <ul>
+          <li><span class="material-symbols-outlined">bed</span> 2 Dormitorios</li>
+          <li><span class="material-symbols-outlined">restaurant</span> Cocina-comedor</li>
+          <li><span class="material-symbols-outlined">weekend</span> Living con estufa a leña</li>
+          <li><span class="material-symbols-outlined">bathtub</span> Baño</li>
+          <li><span class="material-symbols-outlined">deck</span> Galería con asador</li>
+        </ul>
+      </div>
+
+      <p><strong>Servicios:</strong></p>
+      <div class="servicios">
+        <ul>
+          <li><span class="material-symbols-outlined">ac_unit</span> Aire acondicionado</li>
+          <li><span class="material-symbols-outlined">wifi</span> WiFi satelital</li>
+          <li><span class="material-symbols-outlined">kitchen</span> Cocina equipada</li>
+          <li><span class="material-symbols-outlined">tv</span> TV satelital</li>
+          <li><span class="material-symbols-outlined">shower</span> Baño privado</li>
+          <li><span class="material-symbols-outlined">fireplace</span> Estufa a leña</li>
+          <li><span class="material-symbols-outlined">outdoor_grill</span> Asador</li>
+          <li><span class="material-symbols-outlined">directions_car</span> Estacionamiento gratuito</li>
+          <li><span class="material-symbols-outlined">free_breakfast</span> Desayuno incluido</li>
+        </ul>
+      </div>
+    </section>
+
+
+
+    <section id="form-cabana1" class="formulario-reserva">
+      <form id="form">
+        <h2>Consulta disponibilidad</h2>
+        <div class="campo-form">
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre completo" required>
+        </div>
+        <div class="campo-form">
+          <label for="telefono">Teléfono</label>
+          <input type="text" id="telefono" name="telefono" placeholder="54...." required>
+        </div>
+        <div class="campo-form">
+          <label for="email">Correo Electrónico:</label>
+          <input type="email" id="email" name="email" placeholder="tuemail@ejemplo.com" required>
+        </div>
+        <div class="campo-form">
+          <label for="fecha_ingreso">Fecha de Ingreso:</label>
+          <input type="date" id="fecha_ingreso" name="fecha_ingreso" required>
+        </div>
+        <div class="campo-form">
+          <label for="fecha_salida">Fecha de Salida:</label>
+          <input type="date" id="fecha_salida" name="fecha_salida" required>
+        </div>
+        <div>
+          <legend>Casa :</legend>
+          <label for="casa5">
+            <input type="radio" id="casa" name="casa" value="5_Personas" required>
+            Para 5 personas
+          </label>
+        </div>
+        <!-- Captcha -->
+        <div class="g-recaptcha" data-sitekey="6Lc4zCcrAAAAABT7t-scmIrOaolnP1GCLj0TI0-K"></div> 
+        <input type="submit" id="button" class="btn"></input>
+      </form>
+    </section>
+  </main>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="contacto">
+        <p>
+          <i class="fab fa-whatsapp"></i>
+          <a href="https://wa.me/5493834508423" target="_blank" rel="noopener noreferrer">+54 9 3834 508423</a>
+        </p>
+        <p>
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:pedrorodolfocasas@gmail.com">pedrorodolfocasas@gmail.com</a>
+        </p>
+      </div>
+      <p>&copy; 2025 Solar de Los Olivos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="cabana.js"></script>
+  <script src="reserva.js"></script>
+
+
+</body>
+
+</html>

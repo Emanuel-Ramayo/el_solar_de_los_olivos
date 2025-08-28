@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Entre olivos centenarios y silencio andino: El Solar de los Olivos, en Tinogasta, ofrece paz, hospitalidad y naturaleza a 12 ha de paisaje tradicional catamarqueño.">
+  <title>El Solar de Los Olivos</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="/images/casona/solar-logo-2.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script type="text/javascript">
+    emailjs.init('Ca98_CedvO1oXBJF8')
+  </script>
+  <script src="https://www.google.com/recaptcha/enterprise.js" async defer></script>
+</head>
+
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="index.html#finca">La Finca</a></li>
+      <li><a href="index.html#ubicacion">Ubicación</a></li>
+      <li><a href="index.html#casas">Casas</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="contacto">
+      <div class="formulario formulario-reserva">
+        <form>
+          <h3>Dejanos tu consulta</h3>
+
+          <div class="campo-form">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo" required>
+          </div>
+
+          <div class="campo-form">
+            <label for="telefono">Teléfono:</label>
+            <input type="text" id="telefono" name="telefono" placeholder="+54...." required>
+          </div>
+
+          <div class="campo-form">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Ingresa tu email" required>
+          </div>
+
+          <div class="campo-form">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje" rows="4" required></textarea>
+          </div>
+          <div class="g-recaptcha" data-sitekey="6Lc4zCcrAAAAABT7t-scmIrOaolnP1GCLj0TI0-K"></div>
+
+          <input type="submit" id="button" class="btn" value="Enviar">
+        </form>
+      </div>
+
+    </section>
+  </main>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="contacto">
+        <p>
+          <i class="fab fa-whatsapp"></i>
+          <a href="https://wa.me/5493834508423" target="_blank" rel="noopener noreferrer">+54 9 3834 508423</a>
+        </p>
+        <p>
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:pedrorodolfocasas@gmail.com">pedrorodolfocasas@gmail.com</a>
+        </p>
+      </div>
+      <p>&copy; 2025 Solar de Los Olivos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="contacto.js"></script>
+
+
+
+
+</body>
+
+</html>
